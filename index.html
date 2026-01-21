@@ -1,0 +1,158 @@
+<rttractorparts.github.io>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronHarvest Tractor Parts | Heavy Duty Reliability</title>
+    <style>
+        :root {
+            --primary: #d35400; /* Deep Machinery Orange */
+            --secondary: #2c3e50; /* Industrial Slate */
+            --accent: #f39c12;
+            --light: #f8f9fa;
+            --dark: #1a252f;
+        }
+
+        body { font-family: 'Segoe UI', Roboto, sans-serif; margin: 0; padding: 0; line-height: 1.6; background: #fff; }
+
+        /* Navigation */
+        nav { background: var(--dark); color: white; padding: 1.2rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+        .logo { font-size: 1.6rem; font-weight: 800; letter-spacing: -1px; color: var(--primary); }
+        .nav-links a { color: white; text-decoration: none; margin-left: 25px; font-weight: 600; cursor: pointer; transition: 0.3s; }
+        .nav-links a:hover { color: var(--primary); }
+
+        /* Sections Visibility */
+        section { display: none; padding: 60px 5%; min-height: 70vh; }
+        section.active { display: block; animation: fadeIn 0.5s ease-in; }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        /* Home/Hero */
+        #home { padding: 0; background: var(--light); }
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1594498653385-d5172c532c00?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover; background-position: center;
+            height: 500px; display: flex; flex-direction: column; justify-content: center; align-items: center; color: white; text-align: center;
+        }
+        .hero h1 { font-size: 3.5rem; margin-bottom: 10px; text-transform: uppercase; }
+        .hero p { font-size: 1.4rem; margin-bottom: 30px; }
+
+        /* Shop Section */
+        .catalog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-top: 40px; }
+        .part-card { border: 1px solid #ddd; border-radius: 8px; overflow: hidden; transition: 0.3s; }
+        .part-card:hover { box-shadow: 0 10px 20px rgba(0,0,0,0.1); transform: translateY(-5px); }
+        .part-img { width: 100%; height: 200px; background: #eee; object-fit: cover; }
+        .part-info { padding: 20px; }
+        .part-info h3 { margin: 0 0 10px; color: var(--secondary); }
+        .price { color: var(--primary); font-weight: bold; font-size: 1.2rem; }
+        .buy-btn { display: block; width: 100%; padding: 10px; background: var(--secondary); color: white; text-align: center; border: none; margin-top: 15px; border-radius: 4px; cursor: pointer; }
+        .buy-btn:hover { background: var(--primary); }
+
+        /* Contact Section */
+        .contact-container { display: flex; gap: 50px; flex-wrap: wrap; }
+        .contact-form { flex: 2; min-width: 300px; }
+        .contact-info { flex: 1; min-width: 250px; background: var(--light); padding: 30px; border-radius: 8px; }
+        input, textarea { width: 100%; padding: 12px; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 4px; }
+        .submit-btn { background: var(--primary); color: white; padding: 15px 30px; border: none; border-radius: 4px; font-weight: bold; cursor: pointer; }
+
+        /* Footer */
+        footer { background: var(--dark); color: #888; padding: 40px 5%; text-align: center; border-top: 4px solid var(--primary); }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">IRON HARVEST</div>
+    <div class="nav-links">
+        <a onclick="showSection('home')">Home</a>
+        <a onclick="showSection('shop')">Parts Catalog</a>
+        <a onclick="showSection('contact')">Contact Us</a>
+    </div>
+</nav>
+
+<section id="home" class="active">
+    <div class="hero">
+        <h1>Heavy Duty Parts</h1>
+        <p>Keeping your farm running with OEM-quality tractor components.</p>
+        <button class="submit-btn" onclick="showSection('shop')">Browse All Parts</button>
+    </div>
+    <div style="padding: 60px 0; text-align: center;">
+        <h2>Authorized Dealer for Major Brands</h2>
+        <p>John Deere • Case IH • Kubota • Massey Ferguson • New Holland</p>
+    </div>
+</section>
+
+<section id="shop">
+    <h2 style="text-align: center;">Current Parts Inventory</h2>
+    <div class="catalog-grid">
+        <div class="part-card">
+            <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=60&w=400" class="part-img">
+            <div class="part-info">
+                <h3>Diesel Fuel Injector</h3>
+                <p>High-precision fuel delivery for maximum torque.</p>
+                <div class="price">$249.99</div>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+        </div>
+        <div class="part-card">
+            <img src="https://images.unsplash.com/photo-1590959651373-a3db0f38a961?auto=format&fit=crop&q=60&w=400" class="part-img">
+            <div class="part-info">
+                <h3>Heavy Duty Starter</h3>
+                <p>Reliable ignition for cold-weather starts.</p>
+                <div class="price">$185.00</div>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+        </div>
+        <div class="part-card">
+            <img src="https://images.unsplash.com/photo-1530047625168-4b29bf846ca3?auto=format&fit=crop&q=60&w=400" class="part-img">
+            <div class="part-info">
+                <h3>Hydraulic Lift Pump</h3>
+                <p>Maintains pressure for heavy attachments.</p>
+                <div class="price">$412.50</div>
+                <button class="buy-btn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 style="text-align: center;">Talk to a Specialist</h2>
+    <div class="contact-container">
+        <div class="contact-form">
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email Address">
+            <input type="text" placeholder="Tractor Model (e.g. JD 5075E)">
+            <textarea rows="5" placeholder="Which parts are you looking for?"></textarea>
+            <button class="submit-btn">Send Inquiry</button>
+        </div>
+        <div class="contact-info">
+            <h3>Our Shop</h3>
+            <p>📍 123 Rural Route, Heartland, USA</p>
+            <p>📞 Phone: 8448440225</p>
+            <p>✉️ Email: sam@usagroparts.com</p>
+            <hr>
+            <h4>Hours</h4>
+            <p>Mon-Fri: 7:00 AM - 6:00 PM<br>Sat: 8:00 AM - 12:00 PM</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Iron Harvest Tractor Parts. Ships worldwide from our central warehouse.</p>
+</footer>
+
+<script>
+    function showSection(id) {
+        // Hide all sections
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.remove('active');
+        });
+        // Show the clicked section
+        document.getElementById(id).classList.add('active');
+        // Scroll to top
+        window.scrollTo(0,0);
+    }
+</script>
+
+</body>
+</html>
